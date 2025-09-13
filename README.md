@@ -93,3 +93,4 @@ kubectl apply -f k8s-deploy.yml
 Created by `Deepak Arun`
 
 
+# diabetic-model-k8s-deployment
