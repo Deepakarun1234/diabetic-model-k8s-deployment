@@ -21,29 +21,16 @@ spec:
         - containerPort: 8000
         imagePullPolicy: Always
 ---
-# apiVersion: v1
-# kind: Service
-# metadata:
-#   name: diabetes-api-service
-# spec:
-#   selector:
-#     app: diabetes-api
-#   ports:
-#     - protocol: TCP
-#       port: 80
-#       targetPort: 8000
-#   type: LoadBalancer
-
 apiVersion: v1
 kind: Service
 metadata:
   name: diabetes-api-service
 spec:
-  selector:
+  selector:ßß
     app: diabetes-api
   ports:
     - protocol: TCP
       port: 80
       targetPort: 8000
-      nodePort: 30080   # optional fixed port
-  type: NodePort
+  type: LoadBalancer
+
